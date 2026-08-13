@@ -1,0 +1,12 @@
+# build artifacts
+build/
+dist/
+*.exe
+*.pkg
+*.toc
+*.pyz
+*.pyc
+*.pyc
+__pycache__/
+warn-*.txt
+xref-*.html
